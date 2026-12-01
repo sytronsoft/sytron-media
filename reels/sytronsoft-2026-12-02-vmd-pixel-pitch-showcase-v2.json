@@ -1,0 +1,64 @@
+{
+ "product": "Variable Message Display",
+ "total_secs": 58,
+ "speed": 1.0,
+ "voice": "am_adam",
+ "note": "Reel + YouTube Short Wed 2 Dec 2026 v2 (one 9:16 video, 58.0 s), 'What the dots can do': LED display wall in a white building facade over a city plaza. Plan: drafts/2026-12-02-reel/v2/plan.md; facts check: drafts/2026-12-02-reel/v2/facts.md (flags applied: S4 says 'Same picture, three dot sizes' and does not say which pitch is finer; S5 says 'our website' not 'our address'; S6 drops 'across the whole wall'; S8 says nothing about where the live stream comes from); script: drafts/2026-12-02-reel/v2/script.md. Voice starts after the silent 0-4 s logo, no greeting. Facts only from facts/company.yaml Variable Message Display: 'Pixel pitch options P1.5, P2.5 and P3' and 'Shows text messages, images, video and live streaming' (owner stated 1 Dec 2026), plus company website. Spoken forms: P1.5 'P one point five', P2.5 'P two point five', P3 'P three', www.sytronsoft.com 'w w w dot sytronsoft dot com' (as 25 Nov) and 'sytronsoft dot com'; on screen the exact forms stay P1.5 / P2.5 / P3 / www.sytronsoft.com. No mm, distances, resolutions, prices, indoor/outdoor, stream source. Voice only, no music.",
+ "lines": [
+  {
+   "at": 4.3,
+   "text": "Look closer. Every picture on this wall is made of dots."
+  },
+  {
+   "at": 10.3,
+   "text": "Our Variable Message Display comes in three pixel pitches. P one point five. P two point five. P three."
+  },
+  {
+   "at": 18.3,
+   "text": "Same picture, three dot sizes. Pick the pitch you need."
+  },
+  {
+   "at": 25.3,
+   "text": "It shows text messages: a welcome, or our website, sytronsoft dot com."
+  },
+  {
+   "at": 31.3,
+   "text": "Images, too: one still picture on the wall."
+  },
+  {
+   "at": 37.3,
+   "text": "And video: the same picture, now moving."
+  },
+  {
+   "at": 44.3,
+   "text": "And live streaming, shown on the wall as it happens."
+  },
+  {
+   "at": 50.0,
+   "text": "The Sytronsoft Variable Message Display. More at w w w dot sytronsoft dot com."
+  }
+ ],
+ "titles": [
+  "Variable Message Display",
+  "Every picture is made of dots",
+  "Pick your pixel pitch",
+  "Same picture, three dot sizes",
+  "Text messages",
+  "Images",
+  "Video",
+  "Live streaming",
+  "Innovate. Develop. Deliver."
+ ],
+ "scenes": [
+  {"start": 0,  "secs": 4, "title": "Variable Message Display",      "wall": "Logo + SYTRONSOFT"},
+  {"start": 4,  "secs": 6, "title": "Every picture is made of dots", "wall": "Balloon over hills (still), loupe shows the dot grid"},
+  {"start": 10, "secs": 8, "title": "Pick your pixel pitch",         "wall": "Three stacked tiles, same balloon: P1.5 / P2.5 / P3"},
+  {"start": 18, "secs": 7, "title": "Same picture, three dot sizes", "wall": "Same balloon, three dot sizes, a loupe on each tile"},
+  {"start": 25, "secs": 6, "title": "Text messages",                 "wall": "WELCOME\nENJOY YOUR DAY + ticker www.sytronsoft.com"},
+  {"start": 31, "secs": 6, "title": "Images",                        "wall": "Still lake landscape"},
+  {"start": 37, "secs": 7, "title": "Video",                         "wall": "The landscape, moving"},
+  {"start": 44, "secs": 6, "title": "Live streaming",                "wall": "Live view of the plaza + LIVE chip"},
+  {"start": 50, "secs": 8, "title": "Innovate. Develop. Deliver.",   "wall": ""}
+ ],
+ "end_card": ["Sytronsoft logo", "SYTRONSOFT", "www.sytronsoft.com", "info@sytronsoft.com", "Electronic City, Bengaluru 560083", "Innovate. Develop. Deliver."]
+}
