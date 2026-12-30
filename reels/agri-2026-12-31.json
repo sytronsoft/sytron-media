@@ -1,0 +1,17 @@
+{
+ "product": "Sytron Agri",
+ "total_secs": 59,
+ "speed": 1.0,
+ "voice": "am_adam",
+ "note": "Reel Thu 31 Dec 2026 19:00 IST, Hand-Tooled Leather with dyed panels (tan, oxblood, teal, forest green, cream stitching). Angle: a village baker working the night before New Year's midnight loaves: lamp = light, trays = valves, oven fire = pump, one phone = the baker's hand. Facts only from company.yaml: control pumps, valves and lights from one phone; valves open first, then the pump starts, so the pump never pushes against a closed line. No numbers beyond the fixed closing, no names, sensor models, prices or unfinished features. Website spoken 'www dot sytronsoft dot com', shown www.sytronsoft.com only. Voice only, no music.",
+ "lines": [
+  {"at": 0.5, "text": "Tonight the baker works while the village sleeps."},
+  {"at": 4.3, "text": "The lanes are quiet. Only one chimney is awake."},
+  {"at": 9, "text": "One tap, and the shop lamp glows. On a farm, lights answer the same way."},
+  {"at": 16, "text": "Then the trays slide out, one by one. Valves open the same way, in order."},
+  {"at": 25, "text": "The oven fire waits for the trays. Valves first. Then the pump starts, so the pump is never left pushing on a shut line."},
+  {"at": 36, "text": "Lamp, trays and fire are three threads, tied to one phone. Pump, valve, light."},
+  {"at": 45, "text": "Midnight comes. The loaves are warm, and the lamp is still lit. Happy New Year."},
+  {"at": 51, "text": "One phone, three taps, and the night runs itself. Every drop, under control. Visit www dot sytronsoft dot com."}
+ ]
+}
